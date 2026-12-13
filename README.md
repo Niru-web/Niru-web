@@ -2,6 +2,8 @@
 
 Final-year Computer Science and Engineering student based in Chennai, India, focused on **AI/ML** and building practical, data-driven applications.
 
+🔍 **Open to internship opportunities for 2027** in AI/ML and software engineering.
+
 ## 🚀 Featured Project
 **[Invisible Impact Predictor](https://github.com/Niru-web/invisible-impact-predictor)** — an environmental-health GPS that analyses route safety using live weather and air-quality data (FastAPI, Leaflet, Open-Meteo, CAMS), with an AI assistant powered by Claude.
 
@@ -19,5 +21,6 @@ Final-year Computer Science and Engineering student based in Chennai, India, foc
 - Building AI/ML projects
 - Contributing to [Edulenza](https://github.com/Edulenza-edu), an AI-powered education platform
 
-## 📫 Contact
-niran2006.r@gmail.com
+## 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niranjanaraj/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:niran2006.r@gmail.com)
