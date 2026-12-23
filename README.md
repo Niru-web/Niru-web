@@ -8,7 +8,7 @@ Final-year Computer Science and Engineering student based in Chennai, India, foc
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[PhishGuard](https://github.com/Niru-web/phishguard)** | Paste a suspicious email and get a phishing verdict, the red flags behind it and what to do next | Next.js, TypeScript, Gemini, Clerk |
+| **[DecoyMail](https://github.com/Niru-web/decoymail)** · [Live](https://decoymail.vercel.app) | Paste a suspicious email and get a phishing verdict, the red flags behind it and what to do next | Next.js, TypeScript, Gemini, Clerk |
 | **[Invisible Impact Predictor](https://github.com/Niru-web/invisible-impact-predictor)** | Environmental-health GPS that rates route safety from live weather and air-quality data, with an AI assistant | Python, FastAPI, Leaflet |
 | **[Pugai Illa Bhogi](https://github.com/Niru-web/pugai-illa-bhogi)** | AI app for a smoke-free Bhogi in Chennai: item scan, pledges and a smoke map in Tamil and English (WeMakeDevs × AWS Winter Hacks 2026) | Python, AWS Lambda, Bedrock, DynamoDB |
 | **[Hand Finger Detection](https://github.com/Niru-web/hand-finger-detection)** | Real-time finger counting from a webcam for up to four hands, with a separate rule for the thumb | Python, OpenCV, MediaPipe |
